@@ -3,3 +3,4 @@ GEMINI.md
 chatgpt.md
 /data/*
 /.venv/
+.env
